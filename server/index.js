@@ -9,7 +9,7 @@ app.post("/api/predict", async (req, res) => {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(req.body),
-      signal: AbortSignal.timeout(5000),
+      signal: AbortSignal.timeout(60000),
     });
     res.status(r.status).json(await r.json());
   } catch {

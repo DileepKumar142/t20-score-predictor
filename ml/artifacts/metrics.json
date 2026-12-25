@@ -1,0 +1,26 @@
+{
+  "best": "Neural Network",
+  "data": "synthetic",
+  "metrics": {
+    "Linear Regression": {
+      "val_mae": 8.06,
+      "test_mae": 8.46,
+      "test_r2": 0.811
+    },
+    "Random Forest": {
+      "val_mae": 8.27,
+      "test_mae": 8.58,
+      "test_r2": 0.797
+    },
+    "Gradient Boosting": {
+      "val_mae": 7.84,
+      "test_mae": 8.23,
+      "test_r2": 0.813
+    },
+    "Neural Network": {
+      "val_mae": 7.72,
+      "test_mae": 8.12,
+      "test_r2": 0.817
+    }
+  }
+}

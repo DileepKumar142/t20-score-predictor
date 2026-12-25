@@ -80,7 +80,7 @@ function App() {
     try {
       const { overs: _overs, ...rest } = form;
       const body = Object.fromEntries(Object.entries(rest).map(([key, value]) => [key, Number(value)]));
-      const response = await fetch("/api/predict", {
+      const response = await fetch(`${import.meta.env.VITE_API_URL}/api/predict`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ ...body, balls: overs * 6 + balls }),
